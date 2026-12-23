@@ -7,10 +7,10 @@ VERSION = "1.0.0"
 BASE_DIR = Path(__file__).resolve().parent
 
 # Website configuration
-WEBSITE_URL = "https://YOUR-WEBSITE.com"
-REGISTER_URL = WEBSITE_URL + "/register"
+WEBSITE_URL = "https://www.doctorcontact.in"
+LOGIN_URL = "https://www.doctorcontact.in/en/login"
+REGISTER_URL = LOGIN_URL
 
-# Browser configuration
 BROWSER = "chrome"
 HEADLESS = False
 
